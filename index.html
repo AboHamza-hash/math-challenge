@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>تحدي الرياضيات - الصف العاشر</title><meta name="description" content="تحدي الرياضيات للصف العاشر · 287 سؤالًا · اجمع النقاط وافتح الشارات · إعداد أ. محمد إسماعيل"><meta property="og:type" content="website"><meta property="og:title" content="تحدي الرياضيات - الصف العاشر"><meta property="og:description" content="287 سؤالًا · اجمع النقاط وافتح الشارات وتعلّم الحل مع كل خطوة · إعداد أ. محمد إسماعيل"><meta property="og:url" content="https://abohamza-hash.github.io/math-challenge/"><meta property="og:image" content="https://abohamza-hash.github.io/math-challenge/share-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://abohamza-hash.github.io/math-challenge/share-card.png"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>تحدي الرياضيات - الصف العاشر</title><meta name="description" content="تحدي الرياضيات للصف العاشر · 586 سؤالًا · اجمع النقاط وافتح الشارات · إعداد أ. محمد إسماعيل"><meta property="og:type" content="website"><meta property="og:title" content="تحدي الرياضيات - الصف العاشر"><meta property="og:description" content="586 سؤالًا · اجمع النقاط وافتح الشارات وتعلّم الحل مع كل خطوة · إعداد أ. محمد إسماعيل"><meta property="og:url" content="https://abohamza-hash.github.io/math-challenge/"><meta property="og:image" content="https://abohamza-hash.github.io/math-challenge/share-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://abohamza-hash.github.io/math-challenge/share-card.png"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>تحدي الرياضيات</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -106,8 +106,8 @@ body::before{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;op
 
 .hud{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;margin:0 -14px;padding:8px 14px 12px;background:linear-gradient(180deg,var(--ink0) 72%,transparent)}
 .hrow{display:flex;align-items:center;gap:8px}
-.segs{flex:1;display:flex;gap:3px;height:22px;align-items:center;padding:0 2px}
-.segs i{flex:1;min-width:3px;height:14px;border-radius:5px;background:rgba(255,255,255,.2);transition:background .3s,transform .3s}
+.segs{flex:1;min-width:0;overflow:hidden;display:flex;gap:3px;height:22px;align-items:center;padding:0 2px}.segs.dense{gap:1px}.segs.dense i{border-radius:2px}
+.segs i{flex:1 1 0;min-width:0;height:14px;border-radius:5px;background:rgba(255,255,255,.2);transition:background .3s,transform .3s}
 .segs i.ok{background:linear-gradient(180deg,#5cf0a6,#1fb36b);box-shadow:0 0 8px rgba(56,215,138,.7)}
 .segs i.bad{background:linear-gradient(180deg,#ff9a8f,#e5484d)}
 .segs i.cur{background:var(--yellow);transform:scaleY(1.45);animation:blink 1s infinite}
@@ -128,6 +128,8 @@ body.fire::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:1
 .qh{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0 8px}
 .qno{background:var(--w);color:#fff;border-radius:999px;padding:0 14px;font-weight:800;font-size:.8em;font-family:var(--f-ui)}
 .hot-tag{background:linear-gradient(90deg,#ff9d2e,#ff4fa3);color:#fff;border-radius:999px;padding:0 12px;font-size:.74em;font-weight:700}
+.dup-badge{position:absolute;left:-2px;top:-16px;width:74px;height:74px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Aref Ruqaa','Noto Naskh Arabic',serif;font-weight:700;font-size:21px;line-height:1;color:#fff;background:radial-gradient(circle at 30% 25%,#c4a3ff 0,#7c4dff 55%,#4527a0 100%);border:3px solid #fff;box-shadow:0 6px 16px rgba(69,39,160,.45),inset 0 -4px 8px rgba(0,0,0,.18);transform:rotate(-8deg);z-index:3;letter-spacing:0}.qc{position:relative}
+.dup-tag{background:#ffd23f;color:#3b2a00;border-radius:999px;padding:0 12px;font-size:.78em;font-weight:800;border:2px solid #fff3b0}.src-tag{background:rgba(41,199,255,.18);color:#0a5f80;border:1.5px solid #29c7ff;border-radius:999px;padding:0 10px;font-size:.72em;font-weight:700}
 .pr{font-size:.8em;color:var(--mute)}
 .qt{font-size:1.2em;line-height:2;margin:.1em 0 .5em}
 .fig{display:grid;place-items:center;background:#fff;border:2px dashed var(--line);border-radius:16px;padding:10px;margin:6px 0 14px}
@@ -402,7 +404,7 @@ function start(id){
 function cnt(L){var tot={ok:0,bad:0,fixed:0,left:0},rows=[];L.groups.forEach(function(g,gi){var c={ok:0,bad:0,fixed:0,left:0};g.items.forEach(function(it){var s=S.items[it.key];if(s==='ok')c.ok++;else if(s==='bad')c.bad++;else if(s==='fixed')c.fixed++;else c.left++});for(var k in c)tot[k]+=c[k];rows.push({g:g,gi:gi,c:c})});return {tot:tot,rows:rows}}
 function statsInner(L,hl){var r=cnt(L),t=r.tot,wr=t.bad+t.fixed;
   var h='<div class="sc"><div class="g"><b>'+t.ok+'</b>صحيحة</div><div class="r"><b>'+wr+'</b>خاطئة</div><div class="y"><b>'+t.left+'</b>متبقية</div></div><div class="scn">الحساب حسب إجابتك الأولى عن كل سؤال'+(t.fixed?' · صحّحت '+t.fixed+' منها في جولة التصحيح':'')+'</div><div class="gl">';
-  r.rows.forEach(function(o){var c=o.c;h+='<div class="gr'+(hl===o.g?' hl':'')+'"><span>البند '+(o.gi+1)+' · '+(o.g.type==='tf'?'صح / خطأ':'اختيار من متعدد')+' <small style="opacity:.7">('+o.g.items.length+')</small></span><span class="n" style="color:#5cf0a3">✓ '+c.ok+'</span><span class="n" style="color:#ff8f93">✗ '+(c.bad+c.fixed)+'</span><span class="n" style="color:var(--yellow)">… '+c.left+'</span></div>'});
+  r.rows.forEach(function(o){var c=o.c;h+='<div class="gr'+(hl===o.g?' hl':'')+'"><span>البند '+(o.gi+1)+' · '+(o.g.label?o.g.label+' · ':'')+(o.g.type==='tf'?'صح / خطأ':'اختيار من متعدد')+' <small style="opacity:.7">('+o.g.items.length+')</small></span><span class="n" style="color:#5cf0a3">✓ '+c.ok+'</span><span class="n" style="color:#ff8f93">✗ '+(c.bad+c.fixed)+'</span><span class="n" style="color:var(--yellow)">… '+c.left+'</span></div>'});
   return h+'</div>'}
 function modal2(html,label){var m=document.createElement('div');m.className='modal';m.innerHTML='<div class="mbox wide">'+html+'<div style="margin-top:16px"><button class="gbtn" id="mok2">'+label+'</button></div></div>';document.body.appendChild(m);document.getElementById('mok2').onclick=function(){m.remove();snd('tap')}}
 function showResult(hl){var L=P.L;snd('tap');modal2('<h2>نتيجتي</h2><div style="opacity:.85">الدرس '+esc(L.id)+' · '+ttl(L.title)+'</div>'+statsInner(L,hl),'متابعة')}
@@ -421,14 +423,14 @@ function curList(){return P.mode==='main'?P.list:P.fixList}
 function hudHtml(){
   var l=curList(),n=l.length,segs='';
   for(var k=0;k<n;k++){var c=P.mode==='main'?P.hist[k]:(k<P.i?(P.fixHist[k]||'ok'):null);segs+='<i class="'+(c||'')+(k===P.i?' cur':'')+'"></i>'}
-  return '<div class="hud"><div class="hrow"><button class="ibtn" id="back" aria-label="خروج">'+ico('x')+'</button><div class="segs" aria-label="التقدم">'+segs+'</div>'+
+  return '<div class="hud"><div class="hrow"><button class="ibtn" id="back" aria-label="خروج">'+ico('x')+'</button><div class="segs'+(n>45?' dense':'')+'" aria-label="التقدم">'+segs+'</div>'+
    '<div class="combo'+(P.combo>=3?' hot':'')+'" id="cmb">'+flameSvg()+'<span class="num">×'+P.combo+'</span></div></div>'+
    '<div class="hrow2"><span>'+(P.mode==='main'?'الدرس '+P.L.id+' · '+ttl(P.L.title):'جولة التصحيح')+'</span><span><span class="num">'+Math.min(P.i+1,n)+'/'+n+'</span> · <span class="num" id="xpv">'+S.xp+'</span> XP</span></div>'+
    '<div class="hrow3"><button class="gbtn cy" id="prv"'+(P.i<=0?' disabled':'')+'><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>السؤال السابق</button><button class="gbtn pk" id="rsb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>نتيجتي</button></div></div>'}
 function question(){
   var l=curList();if(P.i>=l.length){return P.mode==='main'?finish():finishFix()}
   var x=l[P.i],it=x.it;P.answered=false;document.body.classList.toggle('fire',P.combo>=5);
-  var h=hudHtml()+'<div class="qc" style="--w:'+UC[P.L.unit]+'"><div class="qh"><span class="qno">'+esc(P.L.id)+' · '+x.n+'</span>'+(x.hot?'<span class="hot-tag">تفكير عليا · نقاط مضاعفة</span>':'')+
+  var h=hudHtml()+'<div class="qc" style="--w:'+UC[P.L.unit]+'">'+(it.dup?'<div class="dup-badge">مكرر</div>':'')+'<div class="qh"><span class="qno">'+esc(P.L.id)+' · '+x.n+'</span>'+(x.hot?'<span class="hot-tag">تفكير عليا · نقاط مضاعفة</span>':'')+(it.tag?'<span class="src-tag">'+it.tag+'</span>':'')+
     '<span class="pr">'+(it.match?'اقرأ ثم اكشف الإجابة':(x.g.type==='tf'?'هل العبارة صحيحة أم خاطئة؟':'اختر الإجابة الصحيحة'))+'</span></div><div class="qt">'+it.q+'</div>'+(it.table||'')+(it.fig?'<div class="fig"><img src="'+it.fig+'" alt="شكل السؤال"></div>':'');
   if(it.match)h+='<div class="nr"><span></span><button class="gbtn" id="reveal">اكشف الإجابة</button></div>';
   else if(x.g.type==='tf')h+='<div class="opts tf"><button class="opt" data-a="a"><span class="l">a</span><span class="v">صحيحة</span></button><button class="opt" data-a="b"><span class="l">b</span><span class="v">خاطئة</span></button></div>';
@@ -512,7 +514,7 @@ document.addEventListener('keydown',function(e){var k=(e.key||'').toLowerCase();
 /* ---------- boot ---------- */
 S=load();S.music=false;touchDay();document.documentElement.style.setProperty('--fs',S.fs||1);
 (function(){var s=document.querySelector('.sym'),g=['π','∑','√','∠','x²','∞','Δ','θ','%','±','÷','∫'];for(var i=0;i<14;i++){var e=document.createElement('i');e.textContent=g[i%g.length];e.style.left=(Math.random()*95)+'%';e.style.animationDelay=(-Math.random()*18)+'s';e.style.animationDuration=(14+Math.random()*14)+'s';e.style.fontSize=(34+Math.random()*50)+'px';s.appendChild(e)}})();
-fetch('data.json').then(function(r){return r.json()}).then(function(d){DATA=d;home()}).catch(function(){app.innerHTML='<div class="load">تعذّر تحميل الأسئلة. أعد تحميل الصفحة.</div>'});
+fetch('data.json?v=586').then(function(r){return r.json()}).then(function(d){DATA=d;home()}).catch(function(){app.innerHTML='<div class="load">تعذّر تحميل الأسئلة. أعد تحميل الصفحة.</div>'});
 })();
 </script>
 
